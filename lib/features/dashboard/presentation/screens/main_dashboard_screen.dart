@@ -10,7 +10,7 @@ class MainDashboardScreen extends StatelessWidget {
     final bottomSafeArea = MediaQuery.of(context).padding.bottom;
     return Scaffold(
       appBar: AppBar(
-        title: const Text('SuperHostel'),
+        title: const Text('StarterApp'),
         actions: [
           IconButton(
             icon: const Icon(Icons.account_balance_wallet),

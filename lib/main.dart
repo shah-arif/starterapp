@@ -35,7 +35,7 @@ class MyApp extends ConsumerWidget {
     final locale = ref.watch(localeProvider);
 
     return MaterialApp.router(
-      title: 'SuperHostel',
+      title: 'StarterApp',
       debugShowCheckedModeBanner: false,
 
       // Theming

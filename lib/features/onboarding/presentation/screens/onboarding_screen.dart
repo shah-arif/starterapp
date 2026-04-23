@@ -18,7 +18,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   final List<OnboardingPage> _pages = [
     OnboardingPage(
       icon: Icons.rocket_launch,
-      title: 'Welcome to SuperHostel',
+      title: 'Welcome to StarterApp',
       description: 'A production-ready Flutter template with clean architecture',
     ),
     OnboardingPage(

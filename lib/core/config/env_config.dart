@@ -23,11 +23,11 @@ class EnvConfig {
   static String get appName {
     switch (_environment) {
       case Environment.development:
-        return 'SuperHostel Dev';
+        return 'StarterApp Dev';
       case Environment.staging:
-        return 'SuperHostel Staging';
+        return 'StarterApp Staging';
       case Environment.production:
-        return 'SuperHostel';
+        return 'StarterApp';
     }
   }
 
